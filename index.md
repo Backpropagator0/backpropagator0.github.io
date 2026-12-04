@@ -2,4 +2,4 @@
 
 I like building things
 
-- [Reaction-wheel balancer](balancing-robot.md)
+- [Reaction-wheel Balancing Robot](balancing-robot/balancing-robot.md)
