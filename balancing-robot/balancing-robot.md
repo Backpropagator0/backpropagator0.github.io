@@ -1,7 +1,9 @@
 # Reaction-Wheel Balancing Robot
 A 3D-printed robot that balances using an IMU and reaction wheel control loop
 
-insert photos...
+<img src="Photos/photo2.jpeg" width="50%">
+
+<img src="Photos/photo3.jpeg" width="25%"><img src="Photos/photo1.jpeg" width="25%">
 
 ### Purpose of this project
 This project, while interesting on its own, is mainly a stepping stone to more advanced projects
@@ -59,11 +61,10 @@ For more details, the full Arduino source code is attached in the project folder
 - Motor Vibrations
     - My initial chassis design had the motor and flywheel mounted on the front face of the robot on a 4mm thin wall. However, the whole motor and mounting section would vibrate as the motor spun. This was solved by adding stiffening ribs to the mount section and replacing the bottom corner of the robot with a TPU strip to dampen vibrations against the ground.
 
-## Outcome
+## Results
 
 - Successfully balanced for several 48s test runs (stopped by a programmed safety timeout)
 - Recovered from light taps to the robot chassis
 
-
-
+My test run video, source code, and CAD files are attached in the project folder. 
 
