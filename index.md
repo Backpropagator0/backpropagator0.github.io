@@ -1,5 +1,6 @@
-
-# Documenting My Projects
+---
+title: Documenting My Projects
+---
 
 I like building things
 

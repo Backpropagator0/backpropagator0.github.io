@@ -5,7 +5,7 @@ A 3D-printed robot that balances using an IMU and reaction wheel control loop
 
 <img src="Photos/photo2.jpeg" width="60%">
 
-<img src="Photos/photo3.jpeg" width="25%"><img src="Photos/photo1.jpeg" width="30%">
+<img src="Photos/photo3.jpeg" width="30%"><img src="Photos/photo1.jpeg" width="30%">
 
 ### Purpose of this project
 This project, while interesting on its own, is mainly a stepping stone to more advanced projects
@@ -70,7 +70,13 @@ For more details, the full Arduino source code is attached in the project folder
 
 <video src="test_run.mp4" controls muted width="300"></video>
 
+*Roughly 40s test run, programmed to stop at the end throuhgout a safety timeout.*
 
+## Files
 
-
+- [Arduino source code](https://github.com/Backpropagator0/backpropagator0.github.io/blob/main/balancing-robot/source-code.ino)
+- CAD Files:
+  [chassis](https://github.com/Backpropagator0/backpropagator0.github.io/blob/main/balancing-robot/cad/RobotChasis.stl) ·
+  [reaction wheel](https://github.com/Backpropagator0/backpropagator0.github.io/blob/main/balancing-robot/cad/ReactionWheel.stl) ·
+  [TPU insert](https://github.com/Backpropagator0/backpropagator0.github.io/blob/main/balancing-robot/cad/TPUInsert.stl)
 
