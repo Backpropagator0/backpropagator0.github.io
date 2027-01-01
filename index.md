@@ -2,6 +2,6 @@
 title: Documenting My Projects
 ---
 
-I like building things
 
 - [Reaction-Wheel Balancing Robot](balancing-robot/balancing-robot.md)
+- [Designing My Own Propellers](designing-propellers/designing-propellers.md)
