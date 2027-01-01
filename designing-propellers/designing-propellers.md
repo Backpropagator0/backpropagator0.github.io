@@ -3,9 +3,9 @@ title: DIY 3D-Printed Propellers
 ---
 Designing my own propellers and testing them against store-bought models.
 
-<img src="photos/photo2.jpeg" width="60%">
+<img src="photos/fixed-props.jpeg" width="40%"><img src="photos/folding-with-motor.jpeg" width="40%">
 
-<img src="photos/photo3.jpeg" width="30%"><img src="photos/photo1.jpeg" width="30%">
+<img src="photos/folding-props.jpeg" width="40%"><img src="photos/folding-prop-hinge.jpeg" width="40%">
 
 ### Purpose of this project
 In the past, I've had a lot of fun designing and building RC airplanes, from ones that crashed within seconds, and more recently, some that have flown incredibly well. However, all of these aircraft flew with store=bought injection-molded nylon propellers. While these propellers are very cheap and aerodynamically optimized, I felt that it would be valuable to be able to 3D-print my own propeller designs. Even if they only performed to ~80% of store-bought ones, being able to print dozens of propellers of custom sizes at home would help to widen the scope of what I can do with my RC airplane projects. 
