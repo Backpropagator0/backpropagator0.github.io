@@ -3,7 +3,7 @@ title: DIY 3D-Printed Propellers
 ---
 Designing my own propellers and testing them against store-bought models.
 
-<img src="photos/fixed-props.jpeg" width="40%"><img src="photos/folding-with-motor.jpeg" width="40%">
+<img src="photos/fixed-props.jpeg" width="51.0%"><img src="photos/folding-with-motor.jpeg" width="28.7%">
 
 <img src="photos/folding-props.jpeg" width="40%"><img src="photos/folding-prop-hinge.jpeg" width="40%">
 
