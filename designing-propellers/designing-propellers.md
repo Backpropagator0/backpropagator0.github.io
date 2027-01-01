@@ -79,8 +79,22 @@ Overall, I'm very happy with the outcome of this project. I really enjoyed the p
 
 ### Files
 
-
 - Makerworld Models:
   - [Folding Propellers](https://makerworld.com/en/models/3684095-print-in-place-folding-propellers-for-rc-airplanes#profileId-4230969)
   - [Fixed Propellers](https://makerworld.com/en/models/3612261-rc-propellers-7x4-6x4-6x4-5-nylon-paht-cf#profileId-4140050)
+- [View all STL files on GitHub](https://github.com/backpropagator0/backpropagator0.github.io/tree/main/designing-propellers/cad)
+  - Fixed props
+    - [6x4](cad/Prop%206x4%20Fixed.stl)
+    - [6x4.5](cad/Prop%206x4.5%20Fixed.stl)
+    - [7x4](cad/Prop%207x4%20Fixed.stl)
+    - [8x4](cad/Prop%208x4%20Fixed.stl)
+  - Folding props
+    - [6x4](cad/Prop%206x4%20Folding.stl)
+    - [6x4.5](cad/Prop%206x4.5%20Folding.stl)
+    - [7x4](cad/Prop%207x4%20Folding.stl)
+    - [8x4](cad/Prop%208x4%20Folding.stl)
+  - Small props
+    - [3.5x4.3 3-blade](cad/Prop%203.5x4.3%203-Blade.stl)
+    - [4x2.8 4-blade quiet](cad/Prop%204x2.8%204-Blade%20Quiet.stl)
+    - [4x2.8 4-blade reversible](cad/Prop%204x2.8%204-Blade%20Reversible.stl)
 
