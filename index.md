@@ -2,7 +2,7 @@
 title: Documenting My Projects
 ---
 
-## Welcome to my project web page!
+## Welcome to my project webpage!
 
 I'm using this site to document and organize the various engineering projects I enjoy working on. In the past, I've built RC airplanes, worked with electronics and microcontrollers, and I like designing my own hardware in CAD. I hope to continue this for the next 4 years as I progress through high school, and ultimately work on more advanced and exciting designs. 
 
